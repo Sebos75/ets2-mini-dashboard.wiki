@@ -32,3 +32,8 @@ Windows plugin based on [ets2_dashboard project](https://github.com/skyhisi/ets2
 
 You can build the dash_plugin.dll yourself,
 the sources are located [here](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/windows/source).
+
+
+## Start Dashboard
+1. Arduino - power on.
+2. Start ETS2 (32 bit version).
