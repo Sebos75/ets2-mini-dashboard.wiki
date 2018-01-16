@@ -1,5 +1,5 @@
 # Welcome to ETS2 Mini Dashboard
-
+![](https://github.com/Sebos75/ets2-mini-dashboard/blob/master/images/photo1.png)
 ## Mini Dashboard display information
 - Left/Right Indicator
 - Parking Break
