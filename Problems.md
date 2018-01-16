@@ -1,4 +1,4 @@
-* Adruino pass test ok (strip and display on power on)
-- check if connected Arduino wire to PC
-- check in Windows hardware manager if exists port com (after connect Arduino)
-- check plugin save to correct wersion ETS2 game (32 bit)
+1. Adruino pass test (led strip and oled display lights after power on) but not works from game
+* check if connected Arduino wire to PC
+* check in Windows hardware manager if exists port com (after connected Arduino)
+* check plugin save to correct version ETS2 game (should be 32 bit folder)
