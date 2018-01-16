@@ -1,7 +1,15 @@
-# Welcome to the ETS2 Mini-Dashboard
 # ETS2 Mini Dashboard
 
-## Description
+
+## Mini Dashboard display information
+- Left/Right Indicator
+- Parking Break
+- Break
+- Low Bean
+- High Bean
+- Reserve Fuel
+- Reversing Lights
+- Cruise Control
 
 ## Instalation
 
@@ -18,8 +26,3 @@
 3. Compile and save to ETS plugin folder
 4. Run game
 
-### Problems
-* Adruino pass test ok (strip and display on power on)
-- check if connected Arduino wire to PC
-- check in Windows hardware manager if exists port com (after connect Arduino)
-- check plugin save to correct wersion ETS2 game (32 bit)
