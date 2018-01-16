@@ -35,5 +35,5 @@ the sources are located [here](https://github.com/Sebos75/ets2-mini-dashboard/tr
 
 
 ## Start Dashboard
-1. Arduino - power on.
-2. Start ETS2 (32 bit version).
+1. Power Arduino on
+2. Start ETS2 (32 bit version)
