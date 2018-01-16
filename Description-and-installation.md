@@ -10,7 +10,7 @@
 - Reversing Lights
 - Cruise Control
 ***
-
+[[https://github.com/Sebos75/ets2-mini-dashboard/blob/master/images/photo2.png]]
 
 ## Arduino installation
 1. Download sketch for Adruino - [link](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/arduino)
