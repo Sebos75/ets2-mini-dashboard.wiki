@@ -5,16 +5,17 @@
 ## Instalation
 
 ### Arduino
-1. Download source for Arduino
+1. Download sketch for Adruino - [link](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/arduino)
 2. Compile and upload
-3. Connect WS2801 and test (power on arduino)
-4. Connect display and test (power on arduino)
+3. Connect LED strip WS2801 and test (power on)
+4. Connect display OLED 128x32 and test (power on)
+5. Full test should look like this xxx
 
 ### ETS2 (Windows)
-1. Get Source from xxx
-2. Replace file xxx
+1. Get Source code from xxx
+2. Replace file xxx to
 3. Compile and save to ETS plugin folder
-4. Run game (notice 2 version o)
+4. Run game
 
 ### Problems
 * Adruino pass test ok (strip and display on power on)
