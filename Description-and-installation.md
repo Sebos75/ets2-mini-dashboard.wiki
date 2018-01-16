@@ -16,8 +16,9 @@
 ## Arduino installation
 1. Download sketch from folder [arduino](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/arduino).
 2. Compile and upload.
-3. Connect LED strip WS2801 and test (power Arduino on).
-4. Connect display OLED 128x32 and test (power Arduino on).
+3. Connect LED strip WS2801.
+4. Connect display OLED 128x32.
+5. Power Arduino on (on start application self doing test).
 
 [[https://github.com/Sebos75/ets2-mini-dashboard/blob/master/arduino/Sketch.png]]
 
