@@ -25,3 +25,4 @@
 2. Files (dash_plugin.dll and dash_plugin.txt) save to game folder: "..Euro Truck Simulator 2\bin\win_x86\plugins"
 3. Run game (32 bit version)
 
+Windows plugin based on [ets2_dashboard project](https://github.com/skyhisi/ets2_dashboard)
