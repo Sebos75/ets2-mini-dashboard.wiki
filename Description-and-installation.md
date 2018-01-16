@@ -21,7 +21,7 @@
 [[https://github.com/Sebos75/ets2-mini-dashboard/blob/master/arduino/Sketch.png]]
 
 ## Windows installation (game folder)
-1. Get Source code from xxx
-2. Replace file xxx to
-3. Compile and save to ETS plugin folder
-4. Run game
+1. Download [plugin files](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/windows/plugins)
+2. Files (dash_plugin.dll and dash_plugin.txt) save to game folder: "..Euro Truck Simulator 2\bin\win_x86\plugins"
+3. Run game (32 bit version)
+
