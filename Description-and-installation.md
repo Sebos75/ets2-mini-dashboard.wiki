@@ -1,6 +1,9 @@
 ![](https://github.com/Sebos75/ets2-mini-dashboard/blob/master/images/logo.png)
 # Welcome to ETS2 Mini Dashboard
 ![](https://github.com/Sebos75/ets2-mini-dashboard/blob/master/images/photo1.png)
+
+[Demo on Youtube](https://youtu.be/1BQdSLZSP8Q)
+
 ## Mini Dashboard display information
 - Left/Right Indicator
 - Parking Break
@@ -12,7 +15,6 @@
 - Cruise Control
 ***
 [[https://github.com/Sebos75/ets2-mini-dashboard/blob/master/images/photo2.png]]
-
 ## Arduino installation
 1. Download sketch from folder [arduino](https://github.com/Sebos75/ets2-mini-dashboard/tree/master/arduino).
 2. Compile and upload.
